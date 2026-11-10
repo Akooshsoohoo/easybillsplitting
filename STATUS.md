@@ -2,6 +2,8 @@
 
 Repo: https://github.com/Akooshsoohoo/easybillsplitting. `main` and `ios-release` are identical at f3fd556. Pushing `main` deploys the website to https://www.easybillsplitting.com through Vercel, so ask the owner before merging or pushing it.
 
+## SUBMITTED (11 Nov 2026): version 1.0 with build 6 is "Waiting for Review" in App Store Connect (owner chose build 6 and approved submitting untested in TestFlight). Description and review notes updated (ads, camera, receipt scan), age rating Advertising = Yes (still 4+), privacy answers done, existing screenshots kept (no banner). Manual release. Apple's reply comes by email, up to 48 hours. Still open: merge `release-build4-sync` (Swift fix) into main with the owner's yes; owner tests banner and scan from TestFlight; revoke the app-specific password.
+
 ## Update, 10 Nov 2026 night (supersedes the "Where we stopped" list below where they differ)
 - `main` is b69193e: AdMob banner with REAL ids (app id ca-app-pub-7614951676615021~6169093496, banner unit ca-app-pub-7614951676615021/1804462174, test ads off), native receipt scanner, `public/app-ads.txt` (live on the site). The AdMob app shows "Requires review" until it is linked to the live App Store listing.
 - Build 1.0.0 (5) is uploaded and was Processing at ~3:40 PM. It came from branch `release-build4-sync` (pushed, NOT merged; has a Swift fix for `ReceiptOcrPlugin.swift` and the updated Package.swift). Merge that branch to main after the build checks out, with the owner's yes (it redeploys the site).
