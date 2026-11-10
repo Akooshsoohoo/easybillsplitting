@@ -2,6 +2,13 @@
 
 Repo: https://github.com/Akooshsoohoo/easybillsplitting. `main` and `ios-release` are identical at f3fd556. Pushing `main` deploys the website to https://www.easybillsplitting.com through Vercel, so ask the owner before merging or pushing it.
 
+## Update, 10 Nov 2026 night (supersedes the "Where we stopped" list below where they differ)
+- `main` is b69193e: AdMob banner with REAL ids (app id ca-app-pub-7614951676615021~6169093496, banner unit ca-app-pub-7614951676615021/1804462174, test ads off), native receipt scanner, `public/app-ads.txt` (live on the site). The AdMob app shows "Requires review" until it is linked to the live App Store listing.
+- Build 1.0.0 (5) is uploaded and was Processing at ~3:40 PM. It came from branch `release-build4-sync` (pushed, NOT merged; has a Swift fix for `ReceiptOcrPlugin.swift` and the updated Package.swift). Merge that branch to main after the build checks out, with the owner's yes (it redeploys the site).
+- App Store Connect privacy answers are DONE: 7 data types (Coarse Location, Device ID, Product Interaction, Advertising Data, Other Usage Data, Performance Data linked and tracking; Crash Data not linked, not tracking).
+- Still to do: attach build 5 to version 1.0 (draft still has build 2), age rating Advertising = Yes, description and review notes from `APP_STORE.md` (add a camera line), retake the 5 screenshots with the banner, owner tests banner placement and Scan a receipt in TestFlight, owner's yes, Submit for Review.
+- Signed archives fail (team has no registered devices): use the unsigned archive plus `exportArchive`, and strip the old signatures from GoogleMobileAds and UserMessagingPlatform before export (error 90035). Owner should revoke the app-specific password.
+
 ## Where we stopped (10 Nov 2026, evening). Pick up here.
 - `main` is 866825c: live website and the new iOS look (stripe wallpaper, locked start page with a drawn tea scene, 4-screen intro, short screens fit, hand-tuned accessories in `src/teaPlacement.js`). Build 3 (1.0.0 (3), from 866825c, NO ads) is uploaded to App Store Connect. Build 2 is still the attached build on the draft. Nothing is submitted.
 - The owner decided to put ads in the iOS app first, using Google AdMob (AdSense is not allowed in apps), and to hold Submit for Review until then. Submit still needs the owner's yes in one line.
