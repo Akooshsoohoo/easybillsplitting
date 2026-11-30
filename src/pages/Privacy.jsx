@@ -18,7 +18,7 @@ export default function Privacy() {
   )
 
   return (
-    <ContentPage title="Privacy Policy" subtitle="Last updated 2026-09-14.">
+    <ContentPage title="Privacy Policy" subtitle="Last updated 2026-11-30.">
       <Section title="What this site does not collect">
         <p>
           EasyBillSplitting has no user accounts, no login, and no backend server. The bill amounts, item
@@ -46,12 +46,21 @@ export default function Privacy() {
         </p>
       </Section>
 
-      <Section title="The iOS app">
+      <Section title="The iPhone app">
         <p>
-          The EasyBillSplitting iPhone app does not collect, transmit or sell any personal data. It has no
-          accounts, no advertising and no third-party tracking or analytics. Everything you enter, and your
-          saved split history, stays on your device and is removed if you delete the app. When you tap Share,
-          the image of your split is handed to the iOS share sheet and goes only where you choose to send it.
+          The EasyBillSplitting iPhone app has no accounts and no analytics. Everything you enter, and your
+          saved split history, stays on your device and is removed if you delete the app. If you scan a receipt,
+          the photo is read on your device and is not uploaded. When you tap Share, the image of your split is
+          handed to the iOS share sheet and goes only where you choose to send it.
+        </p>
+        <p>
+          The app shows a banner ad served by Google AdMob. AdMob and its partners may collect a device
+          identifier, approximate location, ad interaction data and diagnostics to serve and measure ads. Where
+          the law requires it you are asked for consent first, and iOS asks whether the app may track you. You
+          can change that choice in your iPhone settings. Learn more about{' '}
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer" style={{ color: colors.greenDark }}>
+            how Google uses data from partner apps
+          </a>.
         </p>
       </Section>
 

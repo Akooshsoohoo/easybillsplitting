@@ -28,8 +28,9 @@ export default function About() {
         <Link to="/how-to-split-a-bill" style={{ color: colors.greenDark }}>how-to guide</Link>.
       </p>
       <p>
-        The tool is intentionally simple. There is no account, no app to install, and no server storing what
-        you type. Each calculation happens in your browser, and once it has real numbers in it, it's
+        The tool is intentionally simple. There is no account and no server storing what you type. You can use it
+        on this website or as a free iPhone app from the App Store. On the website each calculation happens in
+        your browser, and once it has real numbers in it, it's
         automatically saved to{' '}
         <Link to="/history" style={{ color: colors.greenDark }}>your history</Link>, stored only on this device,
         until you remove it. See the{' '}

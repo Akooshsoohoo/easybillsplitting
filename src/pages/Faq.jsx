@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: 'Do I need to create an account?',
-    a: 'No. The tool works immediately with no sign-up, no email address, and no app install.',
+    a: 'No. Neither the website nor the iPhone app asks for a sign-up or an email address, and the website needs nothing installed.',
   },
   {
     q: "How does the app split tax and tip when people ordered different amounts?",
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: 'Is there a mobile app?',
-    a: "There's no separate app. The site is built mobile-first and works the same way in any phone or desktop browser, including the touch-based drag-and-drop for assigning items.",
+    a: 'Yes, there is a free iPhone app called EasyBillSplitting on the App Store. On Android or a computer, this website works in the browser, including drag-and-drop for assigning items.',
   },
   {
     q: 'Does it work without an internet connection?',
@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     q: 'Is EasyBillSplitting free?',
-    a: "Yes, completely free. It's supported by a small amount of on-page advertising and an optional tip jar, not by fees or accounts.",
+    a: "Yes, completely free. It's supported by a small amount of advertising and, on the website, an optional tip jar, not by fees or accounts.",
   },
 ]
 

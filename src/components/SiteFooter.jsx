@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { colors } from '../theme.js'
+import { APP_STORE_URL } from './AppStoreBadge.jsx'
 
 const linkStyle = { fontSize: 13.5, fontWeight: 500, color: colors.text, textDecoration: 'underline', textDecorationColor: '#19b083', textDecorationThickness: 2, textUnderlineOffset: 3 }
 
@@ -14,6 +15,7 @@ export default function SiteFooter() {
           <Link className="foot-link foot-dup" to="/faq" style={linkStyle}>FAQ</Link>
           <Link className="foot-link foot-dup" to="/how-to-split-a-bill" style={linkStyle}>How to split a bill</Link>
           <Link className="foot-link foot-dup" to="/history" style={linkStyle}>History</Link>
+          <a className="foot-link" href={APP_STORE_URL} style={linkStyle}>iPhone app</a>
           <Link className="foot-link" to="/contact" style={linkStyle}>Contact</Link>
           <Link className="foot-link" to="/privacy-policy" style={linkStyle}>Privacy Policy</Link>
           <Link className="foot-link" to="/terms" style={linkStyle}>Terms of Use</Link>

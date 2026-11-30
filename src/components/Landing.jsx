@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { randomTeaScene } from '../teaScene.js'
+import AppStoreBadge from './AppStoreBadge.jsx'
 
 // Website start section. The tea scene is picked in an effect (not during render) so the
 // prerendered HTML and the first client render match; the box reserves its height meanwhile.
@@ -14,7 +15,13 @@ export default function Landing({ onPickEven, onPickItem, showScene = true }) {
       <p className="rise" style={{ animationDelay: '80ms', margin: '14px 0 0', fontSize: 17, lineHeight: 1.5, color: '#4a463e', maxWidth: '36ch' }}>
         No accounts, no math. Split evenly or divide the check item by item, right from your phone.
       </p>
-      <div className="rise" style={{ animationDelay: '160ms', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginTop: 30 }}>
+      {showScene && (
+        <div className="rise" style={{ animationDelay: '120ms', display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginTop: 22 }}>
+          <AppStoreBadge />
+          <span style={{ fontSize: 14, fontWeight: 600 }}>Now on iPhone. Or split right here:</span>
+        </div>
+      )}
+      <div className="rise" style={{ animationDelay: '160ms', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginTop: showScene ? 18 : 30 }}>
         <button
           className="mode-btn"
           onClick={onPickEven}

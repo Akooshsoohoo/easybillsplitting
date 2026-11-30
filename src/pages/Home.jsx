@@ -4,6 +4,7 @@ import Landing from '../components/Landing.jsx'
 import NativeLanding from '../components/NativeLanding.jsx'
 import AdRail from '../components/AdRail.jsx'
 import AdSlot from '../components/AdSlot.jsx'
+import AppSection from '../components/AppSection.jsx'
 import EvenSplitSection from '../components/EvenSplitSection.jsx'
 import ItemsSection from '../components/ItemsSection.jsx'
 import { tapLight } from '../haptics.js'
@@ -34,7 +35,7 @@ function scrollToId(id) {
 export default function Home() {
   usePageMeta(
     'EasyBillSplitting',
-    'Split any bill in seconds. No accounts, no math. Split evenly or by item, right from your phone.'
+    'Split any bill in seconds, on the web or with the free iPhone app. Split evenly or by item, no account needed.'
   )
 
   const [mode, setMode] = useState(null)
@@ -456,6 +457,8 @@ export default function Home() {
 function HomeContent() {
   return (
     <div style={{ marginTop: 72, paddingTop: 40, borderTop: `1px solid ${colors.divider}` }}>
+      <AppSection />
+
       <section>
         <h2 style={{ fontSize: 20, fontWeight: 500, letterSpacing: '-0.02em', margin: '0 0 10px' }}>How it works</h2>
         <p style={{ fontSize: 14.5, lineHeight: 1.65, color: colors.muted1, margin: '0 0 10px' }}>
@@ -480,8 +483,8 @@ function HomeContent() {
       <section style={{ marginTop: 32 }}>
         <h2 style={{ fontSize: 20, fontWeight: 500, letterSpacing: '-0.02em', margin: '0 0 10px' }}>Why use it</h2>
         <p style={{ fontSize: 14.5, lineHeight: 1.65, color: colors.muted1, margin: 0 }}>
-          No account, no app install, and no ads inside the calculator flow itself. Because the math runs
-          entirely in your browser, your bill amounts and names are never uploaded to a server, even when a
+          No account, nothing you have to install, and no ads inside the calculator flow on this site. Because the
+          math runs entirely in your browser, your bill amounts and names are never uploaded to a server, even when a
           split is automatically saved to your history. See the{' '}
           <Link to="/privacy-policy" style={{ color: colors.greenDark }}>privacy policy</Link> for details.
         </p>
@@ -500,7 +503,7 @@ function HomeContent() {
           share of the tax and tip. You can switch tip to an even split on the results screen.
         </FaqRow>
         <FaqRow q="Can I use this if I'm not on my phone?" last>
-          Yes. It's built mobile-first but works the same way on a laptop or tablet.
+          Yes. This website works on a laptop, tablet or any phone. There is also a free iPhone app on the App Store.
         </FaqRow>
         <p style={{ fontSize: 14, margin: '14px 0 0' }}>
           <Link to="/faq" style={{ color: colors.greenDark }}>See the full FAQ</Link>
