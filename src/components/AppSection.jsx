@@ -4,7 +4,6 @@ import { colors } from '../theme.js'
 const SHOTS = [
   { src: '/app/screen-start.jpg', alt: 'The start screen of the iPhone app' },
   { src: '/app/screen-assign.jpg', alt: 'Assigning items to people in the iPhone app' },
-  { src: '/app/screen-results.jpg', alt: 'Each person\'s total in the iPhone app' },
 ]
 
 // Website only: the block about the iPhone app, below the calculator.
@@ -17,7 +16,7 @@ export default function AppSection() {
         then share who owes what to Messages or any other app. The photo is read on your phone. The app is
         free, with a small banner ad and no account.
       </p>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 12, margin: '22px 0' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 16, margin: '22px 0' }}>
         {SHOTS.map((shot) => (
           <img
             key={shot.src}

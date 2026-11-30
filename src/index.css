@@ -202,3 +202,19 @@ html:has(.native-fit), html:has(.native-fit) body { overflow: hidden; height: 10
 .onb-track { flex: 1; display: flex; width: 400%; transition: transform .35s ease; min-height: 0; }
 .onb-page { width: 25%; padding: 28px 24px 0; display: flex; flex-direction: column; box-sizing: border-box; }
 .onb-art { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 0; }
+
+/* Website hero: app on the left with a phone picture, web calculator below. */
+.hero-app { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 30px; align-items: center; }
+.hero-get { display: flex; align-items: center; gap: 16px; margin-top: 26px; }
+.hero-shot { border: 8px solid #111111; border-radius: 36px; overflow: hidden; background: #f6f3ee; }
+.hero-shot::before { content: ''; display: block; width: 34%; height: 18px; margin: 7px auto 4px; border-radius: 999px; background: #111111; position: relative; z-index: 1; }
+.hero-screen { overflow: hidden; }
+.hero-shot img { display: block; width: 100%; height: auto; margin-top: -14%; }
+.hero-or { display: flex; align-items: center; gap: 12px; margin-top: 40px; font-size: 14px; font-weight: 600; }
+.hero-or::before, .hero-or::after { content: ''; flex: 1; height: 2px; background: #1c1b18; }
+@media (max-width: 640px) {
+  .hero-app { grid-template-columns: minmax(0, 1fr); }
+  .hero-get { justify-content: center; }
+  .hero-shot { display: none; }
+  .hero-or { margin-top: 28px; }
+}

@@ -9,18 +9,28 @@ export default function Landing({ onPickEven, onPickItem, showScene = true }) {
   useEffect(() => { setScene(randomTeaScene()) }, [])
   return (
     <section style={{ padding: '56px 0 8px' }}>
-      <h1 className="rise" style={{ animationDelay: '0ms', margin: 0, fontSize: 44, lineHeight: 1.05, fontWeight: 600, letterSpacing: '-0.035em', textWrap: 'pretty' }}>
-        Split any bill in seconds
-      </h1>
-      <p className="rise" style={{ animationDelay: '80ms', margin: '14px 0 0', fontSize: 17, lineHeight: 1.5, color: '#4a463e', maxWidth: '36ch' }}>
-        No accounts, no math. Split evenly or divide the check item by item, right from your phone.
-      </p>
-      {showScene && (
-        <div className="rise" style={{ animationDelay: '120ms', display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginTop: 22 }}>
-          <AppStoreBadge />
-          <span style={{ fontSize: 14, fontWeight: 600 }}>Now on iPhone. Or split right here:</span>
+      <div className={showScene ? 'hero hero-app' : 'hero'}>
+        <div className="hero-copy">
+          <h1 className="rise" style={{ animationDelay: '0ms', margin: 0, fontSize: 44, lineHeight: 1.05, fontWeight: 600, letterSpacing: '-0.035em', textWrap: 'balance' }}>
+            Split any bill in seconds
+          </h1>
+          <p className="rise" style={{ animationDelay: '80ms', margin: '14px 0 0', fontSize: 17, lineHeight: 1.5, color: '#4a463e', maxWidth: '36ch' }}>
+            No accounts, no math. Split evenly or divide the check item by item, right from your phone.
+          </p>
+          {showScene && (
+            // No slide-in here: the badge is drawn once, sharp.
+            <div className="hero-get">
+              <AppStoreBadge height={80} />
+            </div>
+          )}
         </div>
-      )}
+        {showScene && (
+          <div className="hero-shot">
+            <div className="hero-screen"><img src="/app/screen-results.jpg" alt="The iPhone app showing what each person owes" width="598" height="1300" /></div>
+          </div>
+        )}
+      </div>
+      {showScene && <div className="hero-or">or split it here</div>}
       <div className="rise" style={{ animationDelay: '160ms', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginTop: showScene ? 18 : 30 }}>
         <button
           className="mode-btn"
